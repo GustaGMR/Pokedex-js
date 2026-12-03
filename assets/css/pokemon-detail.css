@@ -1,0 +1,221 @@
+.content {
+    min-height: 100vh;
+    height: auto;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 1rem;
+    color: #3b4cca;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.back-link:focus-visible {
+    outline: 3px solid #283593;
+    outline-offset: 3px;
+}
+
+.loading-message,
+.error-message {
+    padding: 1rem;
+    text-align: center;
+}
+
+.pokemon-profile {
+    overflow: hidden;
+    border-radius: 1rem;
+    background: #fff;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
+}
+
+.profile-hero {
+    position: relative;
+    display: flex;
+    min-height: 16rem;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem;
+    color: #fff;
+}
+
+.profile-heading .number {
+    display: block;
+    margin-bottom: .25rem;
+    color: rgb(0 0 0 / 45%);
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: left;
+}
+
+.profile-heading h1 {
+    margin: 0 0 1rem;
+    font-size: clamp(2rem, 8vw, 3.5rem);
+    text-transform: capitalize;
+}
+
+.profile-image {
+    width: min(45%, 15rem);
+    max-height: 15rem;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 8px rgb(0 0 0 / 20%));
+}
+
+.profile-types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.profile-types .type {
+    padding: .4rem .8rem;
+    border-radius: 1rem;
+    background: rgb(255 255 255 / 25%);
+    color: #fff;
+    font-size: .85rem;
+    text-transform: capitalize;
+}
+
+.profile-body {
+    padding: 1.5rem;
+}
+
+.profile-body section {
+    margin-bottom: 1.75rem;
+}
+
+.profile-body h2 {
+    margin: 0 0 .75rem;
+    color: #303943;
+    font-size: 1.25rem;
+}
+
+.stat-list,
+.ability-list,
+.move-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.stat-list {
+    display: grid;
+    gap: .75rem;
+}
+
+.stat-row {
+    display: grid;
+    grid-template-columns: minmax(7rem, 1fr) 2.5rem minmax(5rem, 2fr);
+    gap: .75rem;
+    align-items: center;
+    color: #59636e;
+    font-size: .9rem;
+}
+
+.stat-value {
+    color: #303943;
+    font-weight: 700;
+    text-align: right;
+}
+
+.stat-bar {
+    height: .55rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    background: #e8ebef;
+}
+
+.stat-bar span {
+    display: block;
+    width: var(--stat-width);
+    height: 100%;
+    border-radius: inherit;
+    background: #6c79db;
+}
+
+.ability-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.ability-list li,
+.move-list li {
+    padding: .5rem .75rem;
+    border-radius: 1rem;
+    background: #f3f5f8;
+    color: #3f4852;
+    text-transform: capitalize;
+}
+
+.ability-list small {
+    margin-left: .25rem;
+    color: #707984;
+    text-transform: none;
+}
+
+.evolution-tree,
+.evolution-tree ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin: 0;
+    padding-left: 1rem;
+    list-style: none;
+}
+
+.evolution-tree > li,
+.evolution-tree ul > li {
+    padding: .55rem .8rem;
+    border-radius: 1rem;
+    background: #f3f5f8;
+    color: #3f4852;
+    text-transform: capitalize;
+}
+
+.evolution-tree ul {
+    margin-top: .5rem;
+}
+
+.move-section summary {
+    color: #3b4cca;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.move-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    max-height: 20rem;
+    margin-top: .75rem;
+    overflow: auto;
+}
+
+.move-list li {
+    font-size: .85rem;
+}
+
+@media screen and (max-width: 480px) {
+    .profile-hero {
+        min-height: 13rem;
+        padding: 1.25rem;
+    }
+
+    .profile-body {
+        padding: 1.25rem;
+    }
+
+    .stat-row {
+        grid-template-columns: minmax(6.5rem, 1fr) 2rem minmax(3rem, 1fr);
+        gap: .5rem;
+        font-size: .8rem;
+    }
+}
